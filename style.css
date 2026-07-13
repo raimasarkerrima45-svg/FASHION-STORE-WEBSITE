@@ -1,0 +1,25 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.hero{
+    background:url("../img/model2.jpg") center/cover;
+    height:80vh;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
+
+footer{
+    background:#212529;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
